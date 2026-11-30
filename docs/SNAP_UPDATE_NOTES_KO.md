@@ -1,9 +1,9 @@
-# 📢 SNAP 업데이트 노트 (Update Notes)
+# 📢 SNAP 업데이트 노트 (v2.x)
 
-> **SNAP 한국어 전처리 엔진 (TTS Frontend & Text Normalization) 업데이트 내역**  
-> 공개 Cloud API 및 실시간 데모에 반영된 한국어 발음 변환(G2P), 문맥 변별 및 텍스트 정규화(TN) 개선 사항을 안내합니다.
+> **SNAP 한국어 전처리 엔진 (TTS Frontend & Text Normalization) v2.x 업데이트 아카이브**  
+> 🚀 **v3.0 이후 업데이트(12-Layer SLM 아키텍처 전환)**는 [SNAP v3.0 업데이트 리포트 (`SNAP_UPDATE_NOTES_v3_KO.md`)](SNAP_UPDATE_NOTES_v3_KO.md)에서 확인하세요.
 
-[English](SNAP_UPDATE_NOTES.md) | [한국어](SNAP_UPDATE_NOTES_KO.md) | [메인 페이지로 돌아가기](../README_KO.md)
+[English](SNAP_UPDATE_NOTES.md) | [한국어](SNAP_UPDATE_NOTES_KO.md) | [v3.x 업데이트 노트](SNAP_UPDATE_NOTES_v3_KO.md) | [메인 페이지](../README_KO.md)
 
 ---
 

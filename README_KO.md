@@ -1,7 +1,7 @@
 # SNAP (Semantic Normalization via Attached Probes)
 
 SNAP은 문맥 인지형 실시간 음성 전처리(TTS Frontend & ITN) 엔진입니다.  
-다국어(한국어·일본어·영어) v1.0 연구 기반에 이어, 성능 최적화와 대화체 어미 변환 옵션을 적용한 **한국어 전용 TTS 전처리 엔진 v2.0**을 제공합니다. 일본어/영어 v2.0은 추후 공개할 예정입니다.
+자체 경량 **12-Layer 한국어 SLM(256d)** 백본과 순수 C++ 네이티브 최적화를 적용한 **한국어 전용 TTS 전처리 엔진 v3.0**을 제공합니다. 일본어/영어는 추후 공개할 예정입니다.
 
 [English](README.md) | [한국어](README_KO.md) | [공식 웹사이트](https://snap-libs.github.io/snap/)
 
@@ -9,15 +9,17 @@ SNAP은 문맥 인지형 실시간 음성 전처리(TTS Frontend & ITN) 엔진�
 
 ## 📢 새 소식 (What's New)
 
+* **[2026.11.30] [SNAP v3.0 (SLM 아키텍처 전환) 업데이트 리포트](docs/SNAP_UPDATE_NOTES_v3_KO.md)** ([English](docs/SNAP_UPDATE_NOTES_v3.md)) — 12-Layer SLM(256d) 백본 전환으로 패키지 용량 절반 축소(88.55 MB → 41.17 MB), 추론 속도(표준문 1.31 ms) 및 발음·정규화 정확도 향상.
 * **[2026.11.18] [SNAP-Qwen TTS v1.1 실시간 데모 안내 (Qwen3-TTS 한국어 LoRA)](docs/SNAP_QWEN_DEMO_KO.md)** ([실시간 데모](https://huggingface.co/spaces/softguy777/snap_voice_demo6)) — SNAP의 Qwen 전용 정규화 모드(`tn_for_qwen`)와 한국인 화자 158종을 추가 학습한 Qwen3-TTS `0.6B` 한국어 LoRA 모델 연동 실시간 데모 공개.
-* **[2026.11.09] [SNAP 한국어 전처리 엔진 v2.1.3 업데이트 안내](docs/SNAP_UPDATE_NOTES_KO.md)** ([English](docs/SNAP_UPDATE_NOTES.md)) — Qwen-TTS 지원을 위한 전처리 인터페이스(`tn_for_qwen`) 추가 및 동철이음어 경계·수사 읽기 등 일부 추가 버그 수정.
-* **[2026.11.04] [SNAP 한국어 전처리 엔진 v2.1.2 업데이트 안내](docs/SNAP_UPDATE_NOTES_KO.md)** ([English](docs/SNAP_UPDATE_NOTES.md)) — `-가(價)`·`-권(券·圈·權·拳)` 동철이음이의어 20종 신규 확장, 표준 발음법·외래어 세부 예외 보강 및 다양한 애플리케이션 지원을 위한 SNAP SDK 업데이트.
+* **[2026.11.09] [SNAP 한국어 전처리 엔진 v2.1.3 업데이트 안내 (v2.x 노트)](docs/SNAP_UPDATE_NOTES_KO.md)** ([English](docs/SNAP_UPDATE_NOTES.md)) — Qwen-TTS 지원을 위한 전처리 인터페이스(`tn_for_qwen`) 추가 및 동철이음어 경계·수사 읽기 등 일부 추가 버그 수정.
+* **[2026.11.04] [SNAP 한국어 전처리 엔진 v2.1.2 업데이트 안내 (v2.x 노트)](docs/SNAP_UPDATE_NOTES_KO.md)** ([English](docs/SNAP_UPDATE_NOTES.md)) — `-가(價)`·`-권(券·圈·權·拳)` 동철이음이의어 20종 신규 확장, 표준 발음법·외래어 세부 예외 보강 및 다양한 애플리케이션 지원을 위한 SNAP SDK 업데이트.
 
 ---
 
 ## 🔗 주요 문서 및 데모 링크
 
-### 🚀 SNAP v2.0 (한국어)
+### 🚀 SNAP v3.0 (한국어)
+* 🆕 **[SNAP v3.0 (SLM 아키텍처 전환) 업데이트 리포트](docs/SNAP_UPDATE_NOTES_v3_KO.md)**: 12-Layer SLM(256d) 백본 전환, C++ 런타임 최적화 및 v2.1 대비 종합 벤치마크
 * 📥 **SNAP v2.0 소개서 다운로드 (PDF)**: [한국어](docs/SNAP_v2.0_Overview_KO.pdf) | [영어](docs/SNAP_v2.0_Overview_EN.pdf)
 * 🎮 **[SNAP v2.0 실시간 TTS 데모: SNAP-Qwen TTS 연동 데모 (한국어 LoRA · 158 화자)](https://huggingface.co/spaces/softguy777/snap_voice_demo6)** ([소개 문서](docs/SNAP_QWEN_DEMO_KO.md))
 * 🎮 **[SNAP v2.0 실시간 TTS 데모: SNAP-Edge-tts 연동 데모](https://huggingface.co/spaces/softguy777/snap_voice_demo4)**
@@ -28,9 +30,9 @@ SNAP은 문맥 인지형 실시간 음성 전처리(TTS Frontend & ITN) 엔진�
 * 📊 **[SNAP TN CPU 벤치마크](docs/CPU_BENCHMARK_SNAP_TN_KO.md)**: CPU 아키텍처별 실측 벤치마크 결과 및 하드웨어 특성 분석 (Pure CPU Native)
 ---
 
-## 📌 한국어 v2.0 주요 특징
+## 📌 한국어 v3.0 주요 특징
 
-* **실시간 처리 성능**: Distilled Mini 4-Layer BERT 백본과 C++ 네이티브 최적화를 적용하여 문장당 평균 1.86ms (평균 32자 기준, CPU 단일 스레드 초당 약 530문장) 처리
+* **실시간 처리 성능 & 경량 패키지**: 12-Layer SLM(256d, INT8 14.0 MB) 백본과 순수 C++ 네이티브 최적화를 적용하여 표준문(42자) 평균 1.31 ms(초당 약 763문장), 초단문(12자) 0.68 ms(초당 약 1,463문장)로 처리하며, 단일 언어 팩(`snap_ko.spak`) 크기를 41.17 MB로 경량화
 * **발음 및 정규화 정확도**: 
   - 국립국어원 표준 발음법 전수 검증
   - Head 구조 개편을 통한 정밀한 의미 분석으로 높은 정확도 달성
@@ -49,7 +51,7 @@ SNAP은 문맥 인지형 실시간 음성 전처리(TTS Frontend & ITN) 엔진�
 
 TTS 엔진마다 요구하는 텍스트 입력 규격(일반 텍스트, 음소 ID, 자모 단위 등)은 제각각입니다. SNAP은 텍스트 정규화(TN), 음운 변동(G2P), 운율 태그를 표준 발음 텍스트, 음소 시퀀스, NFD 자모 등 다양한 형태로 출력하므로 대부분의 TTS 아키텍처와 쉽게 연동됩니다.
 
-SNAP v2.0에서는 REST API를 사용하여 연동하는 것이 표준이며, 다음과 같은 연동 방식을 지원합니다:
+SNAP은 REST API를 사용하여 연동하는 것이 표준이며, 다음과 같은 연동 방식을 지원합니다:
 1. **클라우드 REST API를 통한 연동**: 별도 설치 없이 공개 API 엔드포인트를 호출하여 연동
 2. **로컬 REST API 서버를 통한 연동**: SNAP Docker 컨테이너를 로컬 서버에 설치 후 연동
 3. **SNAP SDK를 이용한 연동**: SNAP C++ Shared Library를 통한 직접 링크 연동 (온프레미스 환경용)

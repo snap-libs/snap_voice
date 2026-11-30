@@ -1,7 +1,7 @@
 # SNAP (Semantic Normalization via Attached Probes)
 
 SNAP is a real-time, context-aware speech pre-processing (TTS Frontend & ITN) engine.  
-Building upon the multilingual (Korean, Japanese, English) v1.0 research foundation, we introduce **Korean TTS Frontend Engine v2.0**, engineered for production environments with enhanced C++ performance optimizations and colloquial speech style transformation options. Japanese and English v2.0 will be released in subsequent updates.
+Powered by our lightweight **12-Layer Korean SLM (256d)** backbone and pure C++ native optimizations, we introduce **Korean TTS Frontend Engine v3.0**. Japanese and English updates will follow in subsequent releases.
 
 [English](README.md) | [한국어](README_KO.md) | [Official Website](https://snap-libs.github.io/snap/)
 
@@ -9,15 +9,17 @@ Building upon the multilingual (Korean, Japanese, English) v1.0 research foundat
 
 ## 📢 What's New
 
+* **[2026.11.30] [SNAP v3.0 (SLM Architecture Migration) Update Report](docs/SNAP_UPDATE_NOTES_v3.md)** ([한국어](docs/SNAP_UPDATE_NOTES_v3_KO.md)) — Migrated to a 12-Layer SLM (256d) backbone, cutting pack size in half (88.55 MB → 41.17 MB) while improving latency (1.31 ms standard sentence) and pronunciation/normalization accuracy.
 * **[2026.11.18] [SNAP-Qwen TTS v1.1 Live Demo Guide (Qwen3-TTS Korean LoRA)](docs/SNAP_QWEN_DEMO.md)** ([Live Demo](https://huggingface.co/spaces/softguy777/snap_voice_demo6)) — Launched live demo integrating SNAP's Qwen normalization mode (`tn_for_qwen`) with a 158-speaker Korean LoRA model of Qwen3-TTS `0.6B`.
-* **[2026.11.09] [SNAP Korean Preprocessing Engine v2.1.3 Update](docs/SNAP_UPDATE_NOTES.md)** ([한국어 업데이트 노트](docs/SNAP_UPDATE_NOTES_KO.md)) — Added preprocessing interface (`tn_for_qwen`) for Qwen-TTS support and fixed additional heteronym boundary & numeral reading bugs.
-* **[2026.11.04] [SNAP Korean Preprocessing Engine v2.1.2 Update](docs/SNAP_UPDATE_NOTES.md)** ([한국어 업데이트 노트](docs/SNAP_UPDATE_NOTES_KO.md)) — Added 20 context-dependent heteronyms (`-가(價)` & `-권(券·圈·權·拳)`), reinforced pronunciation & loanword edge cases, and updated SNAP SDK to support diverse applications.
+* **[2026.11.09] [SNAP Korean Preprocessing Engine v2.1.3 Update (v2.x Notes)](docs/SNAP_UPDATE_NOTES.md)** ([한국어 업데이트 노트](docs/SNAP_UPDATE_NOTES_KO.md)) — Added preprocessing interface (`tn_for_qwen`) for Qwen-TTS support and fixed additional heteronym boundary & numeral reading bugs.
+* **[2026.11.04] [SNAP Korean Preprocessing Engine v2.1.2 Update (v2.x Notes)](docs/SNAP_UPDATE_NOTES.md)** ([한국어 업데이트 노트](docs/SNAP_UPDATE_NOTES_KO.md)) — Added 20 context-dependent heteronyms (`-가(價)` & `-권(券·圈·權·拳)`), reinforced pronunciation & loanword edge cases, and updated SNAP SDK to support diverse applications.
 
 ---
 
 ## 🔗 Key Documentation & Live Demos
 
-### 🚀 SNAP v2.0 (Korean)
+### 🚀 SNAP v3.0 (Korean)
+* 🆕 **[SNAP v3.0 (SLM Architecture Migration) Update Report](docs/SNAP_UPDATE_NOTES_v3.md)**: 12-Layer SLM (256d) backbone migration, C++ runtime optimizations, and v2.1 vs v3.0 benchmarks
 * 📥 **SNAP v2.0 Overview Presentation (PDF)**: [Korean](docs/SNAP_v2.0_Overview_KO.pdf) | [English](docs/SNAP_v2.0_Overview_EN.pdf)
 * 🎮 **[SNAP v2.0 Real-time TTS Demo: SNAP-Qwen TTS Integration Demo (Korean LoRA · 158 Voices)](https://huggingface.co/spaces/softguy777/snap_voice_demo6)** ([Demo Guide](docs/SNAP_QWEN_DEMO.md))
 * 🎮 **[SNAP v2.0 Real-time TTS Demo: SNAP-Edge-tts 연동 demo](https://huggingface.co/spaces/softguy777/snap_voice_demo4)**
@@ -28,9 +30,9 @@ Building upon the multilingual (Korean, Japanese, English) v1.0 research foundat
 * 📊 **[SNAP TN CPU Benchmark](docs/CPU_BENCHMARK_SNAP_TN.md)**: CPU hardware benchmark results across architectures (100% Pure CPU Native)
 ---
 
-## 📌 Korean v2.0 Key Features
+## 📌 Korean v3.0 Key Features
 
-* **Real-Time Processing Throughput**: Distilled Mini 4-Layer BERT backbone combined with C++ native optimization achieves an average latency of 1.86 ms per sentence (~530 sentences per second on a single CPU thread, 32 characters baseline).
+* **Real-Time Processing Throughput & Compact Footprint**: 12-Layer SLM (256d, INT8 14.0 MB) backbone with pure C++ native optimizations achieves 1.31 ms average latency on standard sentences (~763 FPS, 42 chars) and 0.68 ms on short sentences (~1,463 FPS, 12 chars), shrinking the single encrypted pack (`snap_ko.spak`) to 41.17 MB.
 * **Pronunciation & Normalization Accuracy**: 
   - Exhaustive verification against the National Institute of Korean Language (NIKL) Standard Pronunciation Rules
   - Restructured Probing Heads for refined semantic analysis and superior disambiguation accuracy
@@ -49,7 +51,7 @@ Building upon the multilingual (Korean, Japanese, English) v1.0 research foundat
 
 TTS engines have varied requirements for text input representations—ranging from raw text to phoneme IDs and graphemes. SNAP flexibly exports normalized text, G2P phoneme sequences, prosodic break tags, and decomposed NFD jamo, making it seamlessly compatible with virtually any TTS architecture.
 
-In SNAP v2.0, REST API communication is the standard integration paradigm, supporting three deployment modes:
+REST API communication is the standard integration paradigm for SNAP, supporting three deployment modes:
 1. **Cloud REST API Integration**: Immediate invocation via the public API endpoint without local installation.
 2. **Local REST API Server Integration**: On-premise deployment via standalone SNAP Docker containers.
 3. **SNAP SDK Direct Linkage**: Ultra-low-latency direct linking via SNAP C++ Shared Libraries (`.so`, `.dll`).

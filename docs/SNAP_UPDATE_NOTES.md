@@ -1,9 +1,9 @@
-# 📢 SNAP Update Notes
+# 📢 SNAP Update Notes (v2.x)
 
-> **Release History for SNAP Korean Preprocessing Engine (TTS Frontend & Text Normalization)**  
-> Summary of user-facing improvements in Korean pronunciation (G2P), contextual disambiguation, and text normalization (TN) live on the public Cloud API and demos.
+> **Release Archive for SNAP Korean Preprocessing Engine v2.x (TTS Frontend & Text Normalization)**  
+> 🚀 **For v3.0 and later (12-Layer SLM Architecture Migration)**, see [SNAP v3.0 Update Report (`SNAP_UPDATE_NOTES_v3.md`)](SNAP_UPDATE_NOTES_v3.md).
 
-[English](SNAP_UPDATE_NOTES.md) | [한국어](SNAP_UPDATE_NOTES_KO.md) | [Back to Main README](../README.md)
+[English](SNAP_UPDATE_NOTES.md) | [한국어](SNAP_UPDATE_NOTES_KO.md) | [v3.x Update Notes](SNAP_UPDATE_NOTES_v3.md) | [Back to Main README](../README.md)
 
 ---
 
