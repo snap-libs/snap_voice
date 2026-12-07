@@ -135,7 +135,7 @@ For air-gapped environments, strict data privacy, and ultra-high-throughput ente
 * **Air-Gapped Operation**: Full offline deployment without external network egress
 * **Flexible Interfaces**: Direct C ABI linking (`.dll`, `.so`) and local REST microservices
 * **Batch Processing**: Zero-overhead batch tensor inference (`snap_process_batch`)
-* **Inquiries**: [snap.leejh@gmail.com](mailto:snap.leejh@gmail.com)
+* **Inquiries**: [contact@snap.ai.kr](mailto:contact@snap.ai.kr)
 
 ---
 

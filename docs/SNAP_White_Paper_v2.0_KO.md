@@ -3,7 +3,7 @@
 > **고성능 C++ 네이티브 엔진 및 지식 증류 BERT 기반 프로덕션 레벨 한국어 TTS 전처리 기술 보고서**  
 > *고성능 C++ 네이티브 파이프라인과 경량 신경망 Probing Head를 결합한 하이브리드 음성 프론트엔드*
 
-**저자**: 이재혁 (Jaihyuk Lee, [snap.leejh@gmail.com](mailto:snap.leejh@gmail.com))  
+**저자**: 이재혁 (Jaihyuk Lee, [contact@snap.ai.kr](mailto:contact@snap.ai.kr))  
 **발행일**: 2026년 9월 | **버전**: 2.0.0  
 
 [English](SNAP_White_Paper_v2.0.md) | [한국어](SNAP_White_Paper_v2.0_KO.md)  

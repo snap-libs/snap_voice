@@ -3,7 +3,7 @@
 > **Real-Time Context-Aware Multilingual Speech Pre-Processing Engine (TTS Frontend & ITN)**  
 > *A Hybrid Architecture Combining Lightweight ONNX BERT Probing Heads with Deterministic Linguistic Rules*
 
-**Author**: Jaihyuk Lee ([snap.leejh@gmail.com](mailto:snap.leejh@gmail.com))  
+**Author**: Jaihyuk Lee ([contact@snap.ai.kr](mailto:contact@snap.ai.kr))  
 **Published**: August 2026 | **Version**: 1.0.0
 
 [English](SNAP_White_Paper_v1.0.md) | [한국어](SNAP_White_Paper_v1.0_KO.md)  

@@ -3,7 +3,7 @@
 > **Production-Grade Korean Speech Pre-Processing via High-Performance Native C++ Engine and Distilled BERT**  
 > *A Hybrid Speech Frontend Combining a High-Performance C++ Native Pipeline with Lightweight Neural Probing Heads*
 
-**Author**: Jaihyuk Lee ([snap.leejh@gmail.com](mailto:snap.leejh@gmail.com))  
+**Author**: Jaihyuk Lee ([contact@snap.ai.kr](mailto:contact@snap.ai.kr))  
 **Published**: September 2026 | **Version**: 2.0.0  
 
 [English](SNAP_White_Paper_v2.0.md) | [한국어](SNAP_White_Paper_v2.0_KO.md)  

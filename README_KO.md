@@ -137,7 +137,7 @@ curl -X POST "https://snap-api-673324870645.asia-northeast3.run.app/v1/normalize
 * **오프라인 환경**: 외부 네트워크 통신 없는 로컬 폐쇄망 구동 지원
 * **인터페이스**: C ABI 직접 링크(DLL / so) 및 로컬 REST 마이크로서비스 지원
 * **배치 처리 API**: 텐서 일괄 처리(`snap_process_batch`) 지원
-* **문의**: [snap.leejh@gmail.com](mailto:snap.leejh@gmail.com)
+* **문의**: [contact@snap.ai.kr](mailto:contact@snap.ai.kr)
 
 ---
 
