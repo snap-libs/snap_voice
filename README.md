@@ -3,7 +3,7 @@
 SNAP is a real-time, context-aware speech pre-processing (TTS Frontend & ITN) engine.  
 Powered by our lightweight **12-Layer Korean SLM (256d)** backbone and pure C++ native optimizations, we introduce **Korean TTS Frontend Engine v3.0**. Japanese and English updates will follow in subsequent releases.
 
-[English](README.md) | [한국어](README_KO.md) | [Official Website](https://snap-libs.github.io/snap/)
+[English](README.md) | [한국어](README_KO.md) | [Official Website](https://snap.ai.kr)
 
 ---
 

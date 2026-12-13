@@ -3,7 +3,7 @@
 SNAP은 문맥 인지형 실시간 음성 전처리(TTS Frontend & ITN) 엔진입니다.  
 자체 경량 **12-Layer 한국어 SLM(256d)** 백본과 순수 C++ 네이티브 최적화를 적용한 **한국어 전용 TTS 전처리 엔진 v3.0**을 제공합니다. 일본어/영어는 추후 공개할 예정입니다.
 
-[English](README.md) | [한국어](README_KO.md) | [공식 웹사이트](https://snap-libs.github.io/snap/)
+[English](README.md) | [한국어](README_KO.md) | [공식 웹사이트](https://snap.ai.kr)
 
 ---
 

@@ -7,7 +7,7 @@
 **발행일**: 2026년 8월 | **버전**: 1.0.0
 
 [English](SNAP_White_Paper_v1.0.md) | [한국어](SNAP_White_Paper_v1.0_KO.md)  
-[공식 웹사이트](https://snap-libs.github.io/snap/) | [텍스트 전처리 데모](https://huggingface.co/spaces/softguy777/snap-demo) | [MeloTTS 데모](https://huggingface.co/spaces/softguy777/snap_voice_demo) | [Piper 데모](https://huggingface.co/spaces/softguy777/snap_voice_demo2) | [F5-TTS 데모](https://huggingface.co/spaces/softguy777/snap_voice_demo3)
+[공식 웹사이트](https://snap.ai.kr) | [텍스트 전처리 데모](https://huggingface.co/spaces/softguy777/snap-demo) | [MeloTTS 데모](https://huggingface.co/spaces/softguy777/snap_voice_demo) | [Piper 데모](https://huggingface.co/spaces/softguy777/snap_voice_demo2) | [F5-TTS 데모](https://huggingface.co/spaces/softguy777/snap_voice_demo3)
 
 > 🚀 **최신 버전 안내**: 최신 대규모 벤치마크 및 상용 엔진 사양은 **[SNAP 한국어 v2.0 기술 백서](SNAP_White_Paper_v2.0_KO.md)** ([English](SNAP_White_Paper_v2.0.md))에서 확인하실 수 있습니다. 본 문서는 Pure Context Probing 원천 기술 연구 백서(v1.0)입니다.
 

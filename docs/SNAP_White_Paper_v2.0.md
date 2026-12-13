@@ -7,7 +7,7 @@
 **Published**: September 2026 | **Version**: 2.0.0  
 
 [English](SNAP_White_Paper_v2.0.md) | [한국어](SNAP_White_Paper_v2.0_KO.md)  
-[Official Website](https://snap-libs.github.io/snap/) | [Live TTS Demo (Demo 4)](https://huggingface.co/spaces/softguy777/snap_voice_demo4) | [Functional Spec](SNAP_KO_v2.0_FUNCTIONAL_SPEC.md) | [API Manual](SNAP_REST_API_MANUAL.md)
+[Official Website](https://snap.ai.kr) | [Live TTS Demo (Demo 4)](https://huggingface.co/spaces/softguy777/snap_voice_demo4) | [Functional Spec](SNAP_KO_v2.0_FUNCTIONAL_SPEC.md) | [API Manual](SNAP_REST_API_MANUAL.md)
 
 ---
 

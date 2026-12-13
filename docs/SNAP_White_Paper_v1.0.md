@@ -7,7 +7,7 @@
 **Published**: August 2026 | **Version**: 1.0.0
 
 [English](SNAP_White_Paper_v1.0.md) | [한국어](SNAP_White_Paper_v1.0_KO.md)  
-[Official Website](https://snap-libs.github.io/snap/) | [Text Frontend Demo](https://huggingface.co/spaces/softguy777/snap-demo) | [MeloTTS Demo](https://huggingface.co/spaces/softguy777/snap_voice_demo) | [Piper Demo](https://huggingface.co/spaces/softguy777/snap_voice_demo2) | [F5-TTS Demo](https://huggingface.co/spaces/softguy777/snap_voice_demo3)
+[Official Website](https://snap.ai.kr) | [Text Frontend Demo](https://huggingface.co/spaces/softguy777/snap-demo) | [MeloTTS Demo](https://huggingface.co/spaces/softguy777/snap_voice_demo) | [Piper Demo](https://huggingface.co/spaces/softguy777/snap_voice_demo2) | [F5-TTS Demo](https://huggingface.co/spaces/softguy777/snap_voice_demo3)
 
 > 🚀 **Latest Version Notice**: For the latest large-scale benchmarks and commercial engine specifications, see the **[SNAP Korean v2.0 Technical White Paper](SNAP_White_Paper_v2.0.md)** ([한국어 v2.0 백서](SNAP_White_Paper_v2.0_KO.md)). This document is the original research white paper (v1.0) establishing Pure Context Probing.
 
