@@ -9,10 +9,9 @@ Powered by our lightweight **12-Layer Korean SLM (256d)** backbone and pure C++ 
 
 ## 📢 What's New
 
+* **[2026.12.15] [SNAP-STT Official Repository Released](https://github.com/snap-libs/snap_stt)** — A lightweight Korean speech recognition engine trained in reverse on SNAP G2P to achieve both high recognition accuracy and broad device portability, running in real time across PCs, smartphones, and small edge devices without a GPU.
 * **[2026.11.30] [SNAP v3.0 (SLM Architecture Migration) Update Report](docs/SNAP_UPDATE_NOTES_v3.md)** ([한국어](docs/SNAP_UPDATE_NOTES_v3_KO.md)) — Migrated to a 12-Layer SLM (256d) backbone, cutting pack size in half (88.55 MB → 41.17 MB) while improving latency (1.18 ms standard sentence) and pronunciation/normalization accuracy.
 * **[2026.11.18] [SNAP-Qwen TTS v1.1 Live Demo Guide (Qwen3-TTS Korean LoRA)](docs/SNAP_QWEN_DEMO.md)** ([Live Demo](https://huggingface.co/spaces/softguy777/snap_voice_demo6)) — Launched live demo integrating SNAP's Qwen normalization mode (`tn_for_qwen`) with a 158-speaker Korean LoRA model of Qwen3-TTS `0.6B`.
-* **[2026.11.09] [SNAP Korean Preprocessing Engine v2.1.3 Update (v2.x Notes)](docs/SNAP_UPDATE_NOTES.md)** ([한국어 업데이트 노트](docs/SNAP_UPDATE_NOTES_KO.md)) — Added preprocessing interface (`tn_for_qwen`) for Qwen-TTS support and fixed additional heteronym boundary & numeral reading bugs.
-* **[2026.11.04] [SNAP Korean Preprocessing Engine v2.1.2 Update (v2.x Notes)](docs/SNAP_UPDATE_NOTES.md)** ([한국어 업데이트 노트](docs/SNAP_UPDATE_NOTES_KO.md)) — Added 20 context-dependent heteronyms (`-가(價)` & `-권(券·圈·權·拳)`), reinforced pronunciation & loanword edge cases, and updated SNAP SDK to support diverse applications.
 
 ---
 

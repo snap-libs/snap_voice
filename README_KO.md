@@ -9,10 +9,9 @@ SNAP은 문맥 인지형 실시간 음성 전처리(TTS Frontend & ITN) 엔진�
 
 ## 📢 새 소식 (What's New)
 
+* **[2026.12.15] [SNAP-STT 공식 저장소 공개](https://github.com/snap-libs/snap_stt/blob/main/README_KO.md)** — SNAP G2P를 역방향으로 학습해 높은 인식률과 뛰어난 기기 이식성을 동시에 확보한 경량 한국어 음성인식 엔진으로, GPU 없이 PC·스마트폰·소형 기기에서 실시간 동작합니다.
 * **[2026.11.30] [SNAP v3.0 (SLM 아키텍처 전환) 업데이트 리포트](docs/SNAP_UPDATE_NOTES_v3_KO.md)** ([English](docs/SNAP_UPDATE_NOTES_v3.md)) — 12-Layer SLM(256d) 백본 전환으로 패키지 용량 절반 축소(88.55 MB → 41.17 MB), 추론 속도(표준문 1.18 ms) 및 발음·정규화 정확도 향상.
 * **[2026.11.18] [SNAP-Qwen TTS v1.1 실시간 데모 안내 (Qwen3-TTS 한국어 LoRA)](docs/SNAP_QWEN_DEMO_KO.md)** ([실시간 데모](https://huggingface.co/spaces/softguy777/snap_voice_demo6)) — SNAP의 Qwen 전용 정규화 모드(`tn_for_qwen`)와 한국인 화자 158종을 추가 학습한 Qwen3-TTS `0.6B` 한국어 LoRA 모델 연동 실시간 데모 공개.
-* **[2026.11.09] [SNAP 한국어 전처리 엔진 v2.1.3 업데이트 안내 (v2.x 노트)](docs/SNAP_UPDATE_NOTES_KO.md)** ([English](docs/SNAP_UPDATE_NOTES.md)) — Qwen-TTS 지원을 위한 전처리 인터페이스(`tn_for_qwen`) 추가 및 동철이음어 경계·수사 읽기 등 일부 추가 버그 수정.
-* **[2026.11.04] [SNAP 한국어 전처리 엔진 v2.1.2 업데이트 안내 (v2.x 노트)](docs/SNAP_UPDATE_NOTES_KO.md)** ([English](docs/SNAP_UPDATE_NOTES.md)) — `-가(價)`·`-권(券·圈·權·拳)` 동철이음이의어 20종 신규 확장, 표준 발음법·외래어 세부 예외 보강 및 다양한 애플리케이션 지원을 위한 SNAP SDK 업데이트.
 
 ---
 
